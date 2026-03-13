@@ -17,14 +17,10 @@ export interface Job {
   description: string;
   requirements: string[];
   logo: string;
-  postedDate: string;
-  companySize: string;
-  industry: string;
 }
 
 export interface MatchResult {
   job: Job;
   score: number;
   matchedTags: string[];
-  status?: 'pending' | 'viewed' | 'interview' | 'rejected' | 'offered';
 }
